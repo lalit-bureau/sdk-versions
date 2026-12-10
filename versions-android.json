@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-01T19:22:08Z",
+  "checked_at": "2026-12-10T09:42:04Z",
   "artifacts": {
     "id/bureau/otl": {
-      "version": "5.1.4",
-      "date": "Thu, 26 Nov 2026 07:03:21 GMT"
+      "version": "5.1.5",
+      "date": "Thu, 10 Dec 2026 09:30:50 GMT"
     },
     "id/bureau/livenesscheck": {
       "version": "2.1.1",
